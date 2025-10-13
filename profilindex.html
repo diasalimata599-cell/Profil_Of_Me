@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTOFOLIO</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -20,9 +21,9 @@
         </nav>
     </header>
     <main>
-        <section id="home"><h1> Bienvenue sur ma page</h1> <p>  Hello, Je suis SALIMATA DIA</p>    </section>
-        <section id="about"> <h2> A propos de moi??</h2><p>Je suis étudiante à l'institut GomyCode Sénégal</p></section>
-        <section id="work"> <h3> Mes Traveaux</h3> <table border="1"> 
+        <section id="home" class="Intro"><h1> Bienvenue sur ma  page</h1> <p>   Hello, Je suis SALIMATA DIA</p>  </section>
+        <section id="about" <h2> A propos de moi??</h2> <img src="img/photo.jpg" alt="photo de SALIMATA" class="photo profil"><p>Je suis étudiante à l'institut GomyCode Sénégal</p></section>
+        <section id="work" class=" Tâches"> <h3> Mes Traveaux</h3> <table border="1"> 
             <tr>
                 <th>Projet </th>
                 <th>Description </th>
@@ -36,11 +37,16 @@
         </table>
         
         </section>
-        <section id="resume"><h4>CV</h4> <p> 2023-2024: Baccalauréat</p>
+        <section id="resume" class="CV"><h4>Mon parcours</h4> <p> 2023-2024: Baccalauréat</p>
         <p> 2024-2025: Formation en Developpement Web</p></section>
-        <section id="contact"><h5> Contact</h5>
+        <section id="contact" class="contact"><h5> <Contactez-moi></Contactez-moi></h5>
         <form>
             <label> Nom:</label>
+            <input type="text" name=" Salimata DIA"><br><br>
+            <label> Email:</label>
+            <input type=" email" name=" diasalimata579@gmail.com">
+            <textarea  placeholder=" Votre message..."></textarea><br><br>
+            <button type="submit">Envoyer</button>
         </form>
         <form> 
             <label> Email:</label>
